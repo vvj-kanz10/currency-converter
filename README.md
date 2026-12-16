@@ -1,22 +1,33 @@
 # VCash - Currency Converter
 
-A currency converter web app with live reference exchange rates and a 30-day trend chart.
+Convert between world currencies using the latest reference rates, and see how a pair has moved over the last 30 days.
+
+**Live demo:** https://currency-converter-by-vvj.netlify.app
+
+![VCash screenshot](screenshot.png)
 
 ## Features
 
-- Convert any amount between currencies
-- Searchable currency list with codes and full names
-- Swap currencies in one click
-- Latest exchange rate with its date
-- 30-day rate chart with percentage change
-- Click a day on the chart to convert at that day's rate
+- **Instant conversion** for any amount
+- **Searchable currency list** with codes and full names
+- **One-click swap** between currencies
+- **30-day trend chart** with percentage change
+- **Historical conversion:** click a day on the chart to use that day's rate
+- **Responsive layout** for desktop and mobile
 
 ## Tech Stack
 
-- React (JavaScript) with Vite
-- CSS
-- Recharts
-- [Frankfurter API](https://frankfurter.dev) for exchange rates (no API key needed)
+| Part | Tool |
+|---|---|
+| Frontend | React (JavaScript), Vite |
+| Styling | CSS |
+| Charts | Recharts |
+| Exchange rates | [Frankfurter API](https://frankfurter.dev), no API key needed |
+| Hosting | Netlify |
+
+## How It Works
+
+The app runs entirely in the browser with no backend. It loads the currency list once, then fetches the rate and 30-day history whenever you change the currency pair.
 
 ## Run Locally
 
@@ -33,8 +44,8 @@ Then open http://localhost:5173
 
 ## Note
 
-Rates are reference rates for information only. Actual bank or card rates will differ.
+Rates are for information only. Actual bank or card rates will differ.
 
 ## Author
 
-Vishnu Vijay
+**Vishnu Vijay** - [GitHub](https://github.com/vvj-kanz10)
